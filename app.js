@@ -72,8 +72,13 @@ function sortearAmigo()
 
         //mostramos el resultado en pantalla
         const listResultado = document.getElementById("resultado");
-        listResultado.innerHTML = amigos[indexAmigo];
-        
-    } 
+        listResultado.innerHTML = "Tu Amigo secreto es : " + amigos[indexAmigo];
+
+        //limpiamos el array
+        amigos = [];
+        //limpiamos la lista de amigos
+        document.querySelector("#listaAmigos").innerHTML = "";
+
+    }
 
 }
